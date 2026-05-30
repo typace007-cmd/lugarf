@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>exkursion</title>
+<head>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=devace-width, initial-scale=1.0"> 
+    <body>
+      </header>
+      <main>
+        <section id="hero">
+          <h1>Экскурсии</h1>
+          <p>База отдыха "Альпийские луга"</p>
+        </section> 
+        <div class="carousel">
+         <div class="carousel-inner">
+          <div class="carousel-item">
+           <img src="Slide10.jpg" alt="Image 10">
+        </div>
+        <div class="carousel-item">
+          <img src="Slide11.jpg" alt="Image 11">
+        </div>
+        <div class="carousel-item">
+         <img src="Slide12.jpg" alt="Image 12">
+       </div>
+     </div>
+  </div>
+        <section id="hero">
+              <p> Семейные экскурсии на базе отдыха: приключения для детей и взрослых!<br>
+                  Пусть отдых запомнится всей семье яркими открытиями! Мы разработали маршруты, интересные и детям, и родителям:<br>
+                  -Экологическая тропа: учимся читать следы животных, узнаём деревья и травы, играем в природные игры.<br>
+                  -Клад на озере: квест у воды с загадками и поиском «клада» (сладкие призы гарантированы!).<br>
+                  -Вечерняя прогулка: истории у костра, наблюдение за звёздами, тёплые пледы и какао.</p>
+        </section>
+        <script>
+            let slideIndex = 0;
+            showSlides();
+            function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("carousel-item");
+            for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+             slides[slideIndex-1].style.display = "block";
+              setTimeout(showSlides, 3000); 
+           }
+         </script>  
+    </body>
+</html>  

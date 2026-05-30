@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>restor</title>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=devace-width, initial-scale=1.0"> 
+    <body>
+    	</header>
+      <main>
+        <section id="hero">
+          <h1>Ресторан</h1>
+          <p>База отдыха "Альпийские луга"</p>
+        </section> 
+        <div class="carousel">
+         <div class="carousel-inner">
+          <div class="carousel-item">
+           <img src="Slide7.jpg" alt="Image 7">
+        </div>
+        <div class="carousel-item">
+          <img src="Slide8.jpg" alt="Image 8">
+        </div>
+        <div class="carousel-item">
+         <img src="Slide9.jpg" alt="Image 9">
+       </div>
+     </div>
+  </div>
+        <section id="hero">
+                  <p> Отложите суету в сторону — вас ждёт ресторан на базе отдыха, где природа встречается с гастрономией.<br>
+                      Представьте: свежий воздух, пение птиц и аромат блюд, приготовленных с душой. Устройтесь поудобнее на террасе с видом на лес или озеро — и позвольте себе насладиться моментом.<br>
+                      В меню — блюда из локальных продуктов:<br>
+                      -уха из свежевыловленной рыбы;<br>
+                      -мясо, запечённое на углях;<br>
+                      -лесные ягоды и травы в десертах.<br>
+                      Здесь каждая трапеза становится частью отдыха. Забудьте о спешке — время течёт медленнее, а вкус еды становится ярче.</p>
+        </section>
+        <script>
+            let slideIndex = 0;
+            showSlides();
+            function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("carousel-item");
+            for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+             slides[slideIndex-1].style.display = "block";
+              setTimeout(showSlides, 3000); 
+           }
+         </script>    
+    </body>
+</html>  

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>banya</title>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=devace-width, initial-scale=1.0"> 
+    <body>
+    	</header>
+      <main>
+        <section id="hero">
+          <h1>Баня</h1>
+          <p>База отдыха "Альпийские луга"</p>
+        </section> 
+        <div class="carousel">
+         <div class="carousel-inner">
+          <div class="carousel-item">
+           <img src="Slide4.jpg" alt="Image 4">
+        </div>
+        <div class="carousel-item">
+          <img src="Slide5.jpg" alt="Image 5">
+        </div>
+        <div class="carousel-item">
+         <img src="Slide6.jpg" alt="Image 6">
+       </div>
+     </div>
+  </div>
+        <section id="hero">
+              <p>Забота о здоровье начинается с правильной бани!<br>
+                 Парная на нашей базе отдыха — это не просто отдых, а целая оздоровительная процедура:<br>
+                 -улучшает кровообращение;<br>
+                 -помогает вывести токсины;<br>
+                 -укрепляет иммунитет;<br>
+                 -снимает мышечное напряжение;<br>
+                 -очищает кожу и открывает поры.<br>
+                 Почувствуйте, как с каждым вдохом вы становитесь бодрее и здоровее. Запишитесь на сеанс уже сегодня!</p>
+        </section>
+        <script>
+            let slideIndex = 0;
+            showSlides();
+            function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("carousel-item");
+            for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+             slides[slideIndex-1].style.display = "block";
+              setTimeout(showSlides, 3000); 
+           }
+         </script>  
+    </body>
+</html>  

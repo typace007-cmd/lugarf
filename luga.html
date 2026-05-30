@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Home Page</title>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=devace-width, initial-scale=1.0"> 
+    <body>
+      <header>
+      	<nav>
+      		<ul>
+      			<li><a href="#hero" >Альпийские луга</a></li>
+      			<li><a href="#features">О нас</a></li>
+      			<li><a href="#services">Услуги
+            <li><a href="#contact">Контакты</a></li>
+      		</ul>
+        </nav>
+        <div class="phones">
+          <p id="message" >Пожалуйста, заполните все поля формы!</p> 
+          E-mail: <input id="email" name="email" type="text" size="20" /><br /> 
+          Телефон: <input id="phone" name="phone" type="text" size="20" /><br /> 
+          <input name="button" type="submit" value="Проверить" onClick="ValidMail(); ValidPhone();" />
+        </div>  		
+      </header>
+      <main>
+        <section id="hero">
+          <h1>Альпийские луга</h1>
+          <p>База отдыха "Альпийские луга"</p>
+        </section> 
+        <div class="carousel">
+         <div class="carousel-inner">
+          <div class="carousel-item">
+           <img src="Slide1.jpg" alt="Image 1">
+        </div>
+        <div class="carousel-item">
+          <img src="Slide2.jpg" alt="Image 2">
+        </div>
+        <div class="carousel-item">
+         <img src="Slide3.jpg" alt="Image 3">
+       </div>
+     </div>
+  </div>
+        <section id="features">
+          <h2>О нас</h2>
+          <p> Приглашаем вас в наш экологический чистый заповедник!<br>
+              Погрузитесь в мир природы, где чистый воздух и нетронутая красота<br>
+              окружающейсреды создают неповторимую атмосферу гармонии с природой.<br>
+              Наш заповедник – это идеальное место для тех, кто<br> 
+              хочет отдохнуть от городской суеты и насладиться тишиной и спокойствием.</p>
+        </section>  
+        <section id="services">
+          <h2>Услуги</h2>
+          <ul>
+          	<li>
+              <h3>Баня</h3>
+              <a href="banya.html"><input name="button" type="submit" value="Перейти"/></a>
+              <p>Предоставляя современный сервис, наша баня не забыла об истинных традициях
+              	русского парения, поэтому наши парные топятся исключительно
+              	печами-каменками и только березовыми дровами, что позволяет наполнить парные
+                по-настоящему целебным расслабляющим паром.</p>
+            </li>
+            <li>
+              <h3>Ресторан</h3>
+              <a href="restor.html"><input name="button" type="submit" value="Перейти"/></a>
+              <p>В атмосфере домашнего уюта вы можете попробовать самые вкусные и популярные
+              	блюда русской, мордовской и европейской кухни.Свежие аппетитные блинчики, ароматный борщ,
+                чай прямиком из горячего самовара - все это радует посетителей каждый день!</p>
+            </li>
+            <li>
+              <h3>Экскурсии</h3>
+              <a href="exkursion.html"><input name="button" type="submit" value="Перейти"/></a>
+              <p>Тропа проходит мимо живописного озера моренного происхождения. Поднимаясь выше
+              	по течению, можно увидеть и другие следы древнего оледенения: ледниковые озера, кары, цирки, ригели.
+                На одном из ригелей – водопад – любимое место экскурсантов. Он признан финалистом 
+                конкурса «Семь чудес природы Бурятии».Выше него раскинулись живописные альпийские луга с анемонами, геранью,
+                черношапочные сурки, занесённые в Красную Книгу России</p>
+            </li>
+          </ul>
+       </section>
+       <section id="contact">
+        	<h2>Контакты</h2>
+        	<ul>
+        	  <li>
+        	  	<p>8 (888) 888-88-88</p>
+        	  	<p>alpina@gmail.com</p>
+        	  </li>
+        	</ul>
+        </section>
+    </main>
+    <footer>
+    	<p>Copyright and rights information</p>
+    	 <script>
+    		document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', e => {
+            e.preventDefault();
+            document.querySelector(anchor.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+           });
+   	     </script>
+         <script>
+            let slideIndex = 0;
+            showSlides();
+            function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("carousel-item");
+            for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+             slides[slideIndex-1].style.display = "block";
+              setTimeout(showSlides, 3000); 
+           }
+         </script>
+         <script>
+          function ValidMail() {
+          var re = /^[\w-\.]+@[\w-]+\.[a-z]{2,4}$/i;
+          var myMail = document.getElementById('email').value;
+          var valid = re.test(myMail);
+          if (valid) output = 'Адрес эл. почты введен правильно!';
+          else output = 'Адрес электронной почты введен неправильно!';
+          document.getElementById('message').innerHTML = output;
+          return valid;
+          }
+          function ValidPhone() {
+          var re = /^[\d\+][\d\(\)\ -]{4,14}\d$/;
+          var myPhone = document.getElementById('phone').value;
+          var valid = re.test(myPhone);
+          if (valid) output = 'Номер телефона введен правильно!';
+          else output = 'Номер телефона введен неправильно!';
+          document.getElementById('message').innerHTML = document.getElementById('message').innerHTML+'<br />'+output;
+          return valid;
+          }
+         </script>
+    </body>
+</html>   
